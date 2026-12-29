@@ -80,5 +80,3 @@ I'm Nima Rafati 🙌, a bioinformatics lead with 17+ years of experience turning
 <br />
 
 ---
-
-![Nima's GitHub stats](https://github-readme-stats.vercel.app/api?username=nimarafati&show_icons=true&hide_border=true&hide=stars)
